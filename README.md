@@ -1,5 +1,9 @@
 # Radiance Kasama
 
+[![Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=Radiance-Philippines_radiance-kasama&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=Radiance-Philippines_radiance-kasama)
+[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=Radiance-Philippines_radiance-kasama&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=Radiance-Philippines_radiance-kasama)
+[![Scanned by Aikido](https://img.shields.io/badge/security-scanned%20by%20Aikido-6551F5)](https://www.aikido.dev)
+
 The phone helper for Radiance POS V3 (Radiance-Philippines/radiance-pos#172; the design: radiance-pos
 `docs/android/DESIGN.md`). It is not a POS: the shop sells on the PC, and Kasama works next to it. Each
 person's own phone, linked once by the shop's owner (Office > Phones):
